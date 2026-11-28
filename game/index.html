@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run — The Great Thanksgiving Escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1c1008; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; }
+  canvas { display: block; width: 100%; height: 100%; image-rendering: auto; background: #f7b267; }
+  #hint { position: absolute; left: 0; right: 0; bottom: -1.6em; text-align: center; color: #d9a05b; font-size: 12px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="hint">Turkey Run — an original game. No network needed: everything on this page is local.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

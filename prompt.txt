@@ -1,0 +1,1 @@
+Build entry 1 for the make.fun bounty "Turkey Run" (slug: turkey-run-game-01). Build a complete original turkey-escape game that runs offline in a desktop browser — title screen, HUD, end screen, and restart.
